@@ -181,7 +181,7 @@ params:
   participation:
     opens: Monday, December 7
     closes: Sunday, January 3
-    notifications: Monday, December 28
+    notifications: Friday, January 22
     schedule: Monday, January 25
     opens_comment: Opens after KubeCon notifications go out
     closes_comment: Three weeks after CFP opens
