@@ -54,7 +54,7 @@ buildFuture: false
 params:
   event:
     # state controls the state of the CFP button. Possible values are: pending, cfpopen, cfpclosed, cfppublished, archived
-    state: pending
+    state: cfpopen
     city: Barcelona
     edition: EU 2027
     code: |
@@ -147,7 +147,6 @@ params:
       - type: Media
         sponsors: []
 
-
   social:
     - title: Twitter
       url: 'https://twitter.com/rejektsio'
@@ -187,8 +186,8 @@ params:
     closes_comment: Three weeks after CFP opens
     description:  |
       Cloud Native Rejekts welcomes the rejected proposals from KubeCon + CloudNativeCon or new ones
-      that cover super fresh topics. We offer slots for **30min full-length talks** and **5min
-      lightning talks**.
+      that cover super fresh topics. We offer slots for **30min full-length talks** (and **5min
+      lightning talks** on the day).
       We welcome topics about...
     topics: [
       "core concepts",
@@ -198,7 +197,7 @@ params:
       "new developments + experiments",
       "etc."
     ]
-    # link: https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-atlanta-na-atlanta-2025/schedule/
+    link: https://sessionize.com/cloud-native-rejekts-eu-2027/
     # volunteer_form: https://forms.gle/R1sSnytKmMXBBmDR9
 
   # This controls showing of a video at the bottom of the event page
