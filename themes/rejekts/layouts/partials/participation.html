@@ -34,8 +34,8 @@
         {{- end -}}
             {{- if or (eq .event.state "cfppublished") (eq .event.state "cfpclosed") -}}
             <p class="participation__description">The CFP for the Cloud Native Rejekts {{ .event.edition }} is now closed.</p>
-            {{- else if eq .event.state "cfppublished" -}}
-            <a class="sponsor__link" href="https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-eu-2020/talk/">
+            {{- else if and (eq .event.state "cfppublished") (.schedule.link) -}}
+            <a class="sponsor__link" href="{{ .schedule.link }}">
                 See the full list of talks</a>
             {{- else if eq .event.state "cfpopen" -}}
             <p class="participation__description">The CFP for the Cloud Native Rejekts {{ .event.edition }} is now open.</p>
